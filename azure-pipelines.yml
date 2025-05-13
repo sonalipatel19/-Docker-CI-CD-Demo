@@ -11,12 +11,9 @@ pool:
 
 steps:
 - task: Docker@2
-  displayName: 'Build and push image to ACR'
   inputs:
+    containerRegistry: 'proj6acr-connection'
+    repository: 'proj6-image'
     command: 'buildAndPush'
-    repository: '$(imageName)'
-    dockerfile: 'Dockerfile'
-    containerRegistry: 'proj6acr-connection'  # ← Ensure this matches service connection name
-    tags: |
-      v1
+    Dockerfile: '**/Dockerfile'
 

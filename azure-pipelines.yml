@@ -16,4 +16,5 @@ steps:
     repository: 'proj6-image'
     command: 'buildAndPush'
     Dockerfile: '**/Dockerfile'
+    tags: 'v1'
 
